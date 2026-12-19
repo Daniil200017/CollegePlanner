@@ -1,0 +1,25 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="CollegePlanner.Views.MainView"
+             Background="{DynamicResource Bg}">
+    <Grid x:Name="Root" Background="{DynamicResource Bg}">
+        <Grid RowDefinitions="Auto,*,Auto">
+            <StackPanel Margin="20,16,20,8" Spacing="2">
+                <TextBlock x:Name="Title" Classes="title" />
+                <TextBlock x:Name="SubTitle" Classes="muted" />
+            </StackPanel>
+            <ScrollViewer x:Name="Scroll" Grid.Row="1">
+                <StackPanel x:Name="Main" Margin="16,4,16,20" Spacing="10" />
+            </ScrollViewer>
+            <Border Grid.Row="2" Classes="nav">
+                <UniformGrid x:Name="Nav" Columns="4" />
+            </Border>
+        </Grid>
+
+        <Border x:Name="Overlay" IsVisible="False" Background="{DynamicResource Bg}">
+            <ScrollViewer x:Name="FormScroll">
+                <StackPanel x:Name="Form" Margin="20,20,20,40" Spacing="10" />
+            </ScrollViewer>
+        </Border>
+    </Grid>
+</UserControl>

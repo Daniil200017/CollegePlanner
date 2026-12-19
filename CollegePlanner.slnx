@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="CollegePlanner.Android/CollegePlanner.Android.csproj">
+    <Deploy />
+  </Project>
+  <Project Path="CollegePlanner.Desktop/CollegePlanner.Desktop.csproj" />
+  <Project Path="CollegePlanner/CollegePlanner.csproj" />
+</Solution>
